@@ -1,0 +1,62 @@
+name: novel_downloader
+description: Novel Downloader for Central Novel - Android APK application
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP requests
+  dio: ^5.4.0
+  http: ^1.1.0
+
+  # HTML parsing
+  html: ^0.15.4
+  beautiful_soup_dart: ^0.3.0
+
+  # EPUB generation and reading
+  epubx: ^2.0.0
+  flutter_epub: ^2.0.0
+
+  # File system and permissions
+  path_provider: ^2.1.1
+  permission_handler: ^11.1.0
+  share_plus: ^7.2.1
+
+  # Local storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # WebView for Cloudflare bypass
+  webview_flutter: ^4.4.2
+  flutter_inappwebview: ^6.0.0
+
+  # State management
+  provider: ^6.1.1
+
+  # UI components
+  cupertino_icons: ^1.0.6
+  fluttertoast: ^8.2.4
+  shimmer: ^3.0.0
+  cached_network_image: ^3.3.0
+
+  # Utilities
+  intl: ^0.18.1
+  url_launcher: ^6.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+
+  # assets:
+  #   - assets/images/
